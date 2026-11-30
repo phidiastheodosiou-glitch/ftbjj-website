@@ -88,6 +88,8 @@
   .hero h1 { margin-top: 16px; }
   .hero .lead { margin-top: 22px; max-width: 30em; }
   .hero .cta { margin-top: 30px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; }
+  .hero .deadline { margin-top: 16px; font-size: 16px; font-weight: 700; }
+  .hero .deadline a { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
   .hero figure { margin: 0; }
   .hero figure img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 40% 22%; border-radius: 22px; }
   .hero figcaption { margin-top: 10px; }
@@ -155,7 +157,7 @@
   .gallery figure.wide { grid-column: 1 / -1; }
   .gallery figure.wide img { aspect-ratio: 16 / 10; object-position: 50% 42%; }
 
-  .room { display: grid; grid-template-columns: 1fr; gap: 12px; margin: 0 0 44px; }
+  .room { display: grid; grid-template-columns: 1fr; gap: 12px; margin: 28px 0 0; }
   @media (min-width: 640px) { .room { grid-template-columns: 1fr 1fr; gap: 16px; } }
   .room figure { margin: 0; }
   .room img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 16px; display: block; }
@@ -215,6 +217,7 @@
           <a class="btn" href="https://sthenos.live/j/ftbjj-limassol-0hxo/signup"><span class="en">Join us for your 7-day free trial</span><span class="el">Ξεκινήστε με 7 μέρες δωρεάν</span></a>
           <span class="small"><span class="en">No contract. No joining fee.</span><span class="el">Χωρίς συμβόλαιο. Χωρίς κόστος εγγραφής.</span></span>
         </div>
+        <p class="deadline"><a href="#prices"><span class="en">December is the last month at €65.</span><span class="el">Ο Δεκέμβριος είναι ο τελευταίος μήνας στα €65.</span></a></p>
       </div>
       <figure>
         <img src="assets/hero-black-belt-day.jpg" alt="Feidias Theodosiou smiling as he ties on his black belt, with teammates applauding" width="1000" height="1500">
@@ -254,6 +257,11 @@
           <h3><span class="en">Kids, 4 to 15</span><span class="el">Παιδιά, 4 έως 15</span></h3>
           <p><span class="en">Two age groups, every weekday. They learn discipline, confidence and how to stay calm. Parents are welcome to watch every class.</span><span class="el">Δύο ηλικιακές ομάδες, κάθε καθημερινή. Μαθαίνουν πειθαρχία, αυτοπεποίθηση και ψυχραιμία. Οι γονείς είναι ευπρόσδεκτοι να παρακολουθούν κάθε μάθημα.</span></p>
         </article>
+      </div>
+      <div class="room">
+        <figure><img src="assets/room-logo-wall.jpg" alt="The FTBJJ mat room: grey mats and the wall with the Checkmat, FTBJJ and Marco Canha logos" width="1200" height="1600" loading="lazy" style="object-position:50% 59%"></figure>
+        <figure><img src="assets/room-progress-wall.jpg" alt="The other end of the FTBJJ mat room: grey mats and wall pads under two windows" width="1200" height="1600" loading="lazy" style="object-position:50% 46%"></figure>
+        <p class="room-cap" style="grid-column:1/-1;margin:0;font-size:14px;color:var(--steel)"><span class="en">Our room. New mats for more space, more scrambles and proper aesthetics.</span><span class="el">Η αίθουσά μας. Καινούρια τατάμι για περισσότερο χώρο, περισσότερα scrambles και σωστή αισθητική.</span></p>
       </div>
     </div>
   </section>
@@ -358,13 +366,6 @@
   </section>
 
   <section class="find" id="find">
-    <div class="wrap">
-      <div class="room">
-        <figure><img src="assets/room-logo-wall.jpg" alt="The FTBJJ mat room: grey mats and the wall with the Checkmat, FTBJJ and Marco Canha logos" width="1200" height="1600" loading="lazy" style="object-position:50% 59%"></figure>
-        <figure><img src="assets/room-progress-wall.jpg" alt="The other end of the FTBJJ mat room: grey mats and wall pads under two windows" width="1200" height="1600" loading="lazy" style="object-position:50% 46%"></figure>
-        <p class="room-cap" style="grid-column:1/-1;margin:0;font-size:14px;color:var(--steel)"><span class="en">Our room. New mats for more space, more scrambles and proper aesthetics.</span><span class="el">Η αίθουσά μας. Καινούρια τατάμι για περισσότερο χώρο, περισσότερα scrambles και σωστή αισθητική.</span></p>
-      </div>
-    </div>
     <div class="wrap cols">
       <div>
         <p class="kicker"><span class="en">Find us</span><span class="el">Πού θα μας βρείτε</span></p>
