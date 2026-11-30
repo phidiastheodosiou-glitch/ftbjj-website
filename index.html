@@ -155,6 +155,10 @@
   .gallery figure.wide { grid-column: 1 / -1; }
   .gallery figure.wide img { aspect-ratio: 16 / 10; object-position: 50% 42%; }
 
+  .room { display: grid; grid-template-columns: 1fr; gap: 12px; margin: 0 0 44px; }
+  @media (min-width: 640px) { .room { grid-template-columns: 1fr 1fr; gap: 16px; } }
+  .room figure { margin: 0; }
+  .room img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 16px; display: block; }
   .find .cols { display: grid; grid-template-columns: 1fr; gap: 28px; }
   @media (min-width: 860px) { .find .cols { grid-template-columns: 1fr 1fr; gap: 64px; } }
   .find p { color: var(--mid); margin-top: 14px; }
@@ -351,6 +355,13 @@
   </section>
 
   <section class="find" id="find">
+    <div class="wrap">
+      <div class="room">
+        <figure><img src="assets/room-logo-wall.jpg" alt="The FTBJJ mat room: grey mats and the wall with the Checkmat, FTBJJ and Marco Canha logos" width="1200" height="1600" loading="lazy" style="object-position:50% 59%"></figure>
+        <figure><img src="assets/room-progress-wall.jpg" alt="The other end of the FTBJJ mat room: grey mats and wall pads under two windows" width="1200" height="1600" loading="lazy" style="object-position:50% 46%"></figure>
+        <p class="room-cap" style="grid-column:1/-1;margin:0;font-size:14px;color:var(--steel)"><span class="en">Our room, from both ends. New mats for more space, more scrambles and proper aesthetics.</span><span class="el">Η αίθουσά μας, από τις δύο πλευρές. Καινούρια τατάμι για περισσότερο χώρο, περισσότερα scrambles και σωστή αισθητική.</span></p>
+      </div>
+    </div>
     <div class="wrap cols">
       <div>
         <p class="kicker"><span class="en">Find us</span><span class="el">Πού θα μας βρείτε</span></p>
