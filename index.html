@@ -177,10 +177,17 @@
   .final h2 { font-size: clamp(40px, 7vw, 84px); }
   .final p { margin: 18px auto 0; color: #C9C8C2; max-width: 30em; }
   .final .cta { margin-top: 30px; }
+  .partners { background: var(--ink); color: #C9C8C2; border-top: 1px solid var(--line-light); padding: 44px 0 40px; }
+  .partners .row { display: grid; grid-template-columns: 1fr; gap: 34px; justify-items: center; text-align: center; }
+  @media (min-width: 720px) { .partners .row { grid-template-columns: repeat(3, 1fr); gap: 24px; align-items: start; } }
+  .partners a { display: flex; flex-direction: column; align-items: center; gap: 14px; text-decoration: none; color: inherit; }
+  .partners .logo { height: 64px; display: flex; align-items: center; justify-content: center; }
+  .partners .logo img { display: block; flex: none; }
+  .partners .name { font-size: 13px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--bone); }
+  .partners .sub { font-size: 14px; color: #A7A7A1; line-height: 1.4; max-width: 22em; }
   footer { background: var(--ink); color: #A7A7A1; border-top: 1px solid var(--line-light); padding: 28px 0 96px; font-size: 14px; }
   footer .wrap { display: flex; flex-wrap: wrap; gap: 10px 28px; justify-content: space-between; }
   footer a { text-underline-offset: 3px; }
-  footer .partner { flex-basis: 100%; }
 
   .sticky { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: rgba(244,243,239,.96); border-top: 1px solid var(--line); display: none; }
   .sticky .btn { display: block; text-align: center; padding: 15px; }
@@ -412,12 +419,29 @@
 
 </main>
 
+<section class="partners" aria-label="Lineage and partners" style="padding-bottom:40px">
+  <div class="wrap row">
+    <a href="https://checkmateurope.com/" rel="noopener">
+      <span class="logo"><img src="assets/checkmat-logo-white.svg" alt="Checkmat" width="193" height="52" style="width:193px;height:52px" loading="lazy"></span>
+      <span class="sub"><span class="en">Our team.</span><span class="el">Η ομάδα μας.</span></span>
+    </a>
+    <a href="https://www.instagram.com/marcocanhajiujitsu/" rel="noopener">
+      <span class="logo"><img src="assets/marco-canha-logo.png" alt="Marco Canha Brazilian Jiu-Jitsu" width="64" height="64" style="width:64px;height:64px" loading="lazy"></span>
+      <span class="sub"><span class="en">Feidias's coach.</span><span class="el">Ο προπονητής του Φειδία.</span></span>
+    </a>
+    <a href="https://progressjj.co.uk/" rel="noopener">
+      <span class="logo"><img src="assets/progress-jj-mark-white.svg" alt="Progress Jiu Jitsu" width="48" height="60" style="width:48px;height:60px" loading="lazy"></span>
+      <span class="name">Progress Jiu Jitsu</span>
+      <span class="sub"><span class="en">FTBJJ is a Progress ambassador. 15% off at progressjj.co.uk with code FTBJJ15.</span><span class="el">Η FTBJJ είναι ambassador της Progress. 15% έκπτωση στο progressjj.co.uk με τον κωδικό FTBJJ15.</span></span>
+    </a>
+  </div>
+</section>
+
 <footer>
   <div class="wrap">
     <span>FTBJJ · Feidias Theodosiou Brazilian Jiu-Jitsu</span>
     <span><span class="en">Inside Modus Vivendi Health Centre · Giannou Kranidioti 60, Ekali, 3110 Limassol</span><span class="el">Μέσα στο Modus Vivendi Health Centre · Γιάννου Κρανιδιώτη 60, Εκάλη, 3110 Λεμεσός</span></span>
     <a href="https://www.instagram.com/ftbjjlimassol/">@ftbjjlimassol</a>
-    <span class="partner"><span class="en">FTBJJ is a Progress Jiu Jitsu ambassador. 15% off at <a href="https://progressjj.co.uk/">progressjj.co.uk</a> with code FTBJJ15.</span><span class="el">Η FTBJJ είναι ambassador της Progress Jiu Jitsu. 15% έκπτωση στο <a href="https://progressjj.co.uk/">progressjj.co.uk</a> με τον κωδικό FTBJJ15.</span></span>
   </div>
 </footer>
 
